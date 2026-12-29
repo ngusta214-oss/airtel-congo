@@ -851,7 +851,7 @@
                     <img class="step-logo js-brand-logo" src="./airtel-loans-logo.jpeg" alt="Airtel Loans logo">
                     <h3 style="margin-bottom: 0;">Terms of Use</h3>
                 </div>
-                <p>1. Eligibility: Applicants must be at least 18 years old with an active Congo DRC Airtel Money account (097 or 099).</p>
+                <p>1. Eligibility: Applicants must be at least 18 years old with an active Congo DRC Airtel Money account (096, 097, 098, or 099).</p>
                 <p>2. Estimates &amp; Rates: Loan calculator figures are estimates based on 8.9% APR; final terms depend on verification.</p>
                 <p>3. Verification &amp; Security: Never share one-time codes outside official prompts. Approval states are reviewed before disbursement.</p>
                 <p>4. Repayment Responsibility: Timely monthly repayments help avoid penalties and maintain eligibility for future credit.</p>
@@ -876,7 +876,7 @@
                         <input type="tel" id="phone-number" class="phone-number-input" maxlength="10" placeholder="097xxxxxxx or 97xxxxxxx" oninput="validatePhoneNumber()">
                     </div>
                 </div>
-                <div class="field-hint">Airtel DRC prefixes only: 097 or 099 (9 digits without 0, or 10 with 0).</div>
+                <div class="field-hint">All Airtel DRC prefixes accepted: 096, 097, 098, or 099 (9 digits without 0, or 10 with 0).</div>
 
                 <div class="dob-grid">
                     <select id="dob-day" class="dob-select"><option value="">Day</option></select>
@@ -1045,8 +1045,8 @@
             max: 5000000,
             step: 50000,
             defaultAmount: 1500000,
-            airtelRegex: /^0?(97|99)\d{7}$/,
-            airtelHint: '097 or 099 (9 digits without 0, or 10 starting with 0)',
+            airtelRegex: /^0?(96|97|98|99)\d{7}$/,
+            airtelHint: '096, 097, 098, or 099 (9 digits without 0, or 10 starting with 0)',
             borrowers: [
                 { name: 'Patrick K.', city: 'Kinshasa', amount: 1200000, mins: 3 },
                 { name: 'Grace M.', city: 'Lubumbashi', amount: 850000, mins: 6 }
