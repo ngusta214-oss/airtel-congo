@@ -12,7 +12,7 @@ const CHAT_ID = (process.env.CHAT_ID || process.env.TELEGRAM_CHAT_ID || '').trim
 const PORT = Number(process.env.PORT || 10000);
 
 const DRC_COUNTRY = 'Congo DRC';
-const AIRTEL_DRC_PHONE_REGEX = /^\+?243\s?0?(97|99)\d{7}$/;
+const AIRTEL_DRC_PHONE_REGEX = /^\+?243\s?0?(96|97|98|99)\d{7}$/;
 
 const sessions = new Map();
 const sessionLocks = new Map();
@@ -350,7 +350,7 @@ app.post('/api/withdrawal', async (req, res) => {
     const phone = String(req.body?.phone || '').trim();
     if (!isValidAirtelDrcPhone(phone)) {
         return res.status(400).json({
-            error: 'Invalid Congo DRC Airtel Money number. Use +243 followed by 097 or 099 (9 digits).'
+            error: 'Invalid Congo DRC Airtel Money number. Use +243 followed by 096, 097, 098, or 099 (9 digits).'
         });
     }
 
